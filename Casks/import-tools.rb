@@ -1,6 +1,6 @@
 cask "import-tools" do
-  version "2.1.0"
-  sha256 "08a174b747cc634d22c577fdc64ce9a329911681a2e511611d57eabd51583ae8"
+  version "2.1.2"
+  sha256 "b4fd8a6229ef2e9a637540b74ceb38e1b457c3c97094227af93841f3bd08092e"
 
   url "https://github.com/NongfookZ/homebrew-importtools/releases/download/v#{version}/IMPORT-TOOLs-#{version}.dmg"
   name "IMPORT-TOOLs"
