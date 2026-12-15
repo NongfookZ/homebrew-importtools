@@ -1,4 +1,4 @@
-# IMPORT-TOOLs — Homebrew tap
+# Paddy (ex IMPORT-TOOLs) — Homebrew tap
 
 Import camera cards into DaVinci Resolve: Media Pool, Timeline, proxy Render Queue. Create By NF.
 
