@@ -1,11 +1,11 @@
-cask "import-tools" do
+cask "paddy" do
   version "2.13.0"
   sha256 "6361206651bf17ce39b5014cc8ff0070f265e756c4e275cd26de11cf9e546752"
 
-  url "https://github.com/NongfookZ/homebrew-importtools/releases/download/v#{version}/Paddy-#{version}.dmg"
+  url "https://github.com/NongfookZ/homebrew-paddy/releases/download/v#{version}/Paddy-#{version}.dmg"
   name "Paddy"
   desc "Import camera cards into DaVinci Resolve: Media Pool, Timeline, proxy Render Queue"
-  homepage "https://github.com/NongfookZ/homebrew-importtools"
+  homepage "https://github.com/NongfookZ/homebrew-paddy"
 
   depends_on macos: :ventura
 
