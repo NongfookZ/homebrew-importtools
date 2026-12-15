@@ -4,7 +4,7 @@ cask "paddy" do
 
   url "https://github.com/NongfookZ/homebrew-paddy/releases/download/v#{version}/Paddy-#{version}.dmg"
   name "Paddy"
-  desc "Import camera cards into DaVinci Resolve: Media Pool, Timeline, proxy Render Queue"
+  desc "Import camera cards into DaVinci Resolve with Timeline and proxy renders"
   homepage "https://github.com/NongfookZ/homebrew-paddy"
 
   depends_on macos: :ventura
@@ -13,10 +13,10 @@ cask "paddy" do
 
   # The app is ad-hoc signed (no Apple Developer ID), so clear the quarantine flag
   # to avoid the "unidentified developer" prompt on first launch.
-  postflight do
-    system_command "/usr/bin/xattr",
-                   args: ["-dr", "com.apple.quarantine", "#{appdir}/Paddy.app"],
-                   must_succeed: false
+  postflight_steps do
+    run "/usr/bin/xattr",
+        args:         ["-dr", "com.apple.quarantine", "{{appdir}}/Paddy.app"],
+        must_succeed: false
   end
 
   zap trash: [
